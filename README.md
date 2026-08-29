@@ -21,7 +21,7 @@ Add the repository and dependency to your `pom.xml`:
 <dependency>
     <groupId>org.arya.banking</groupId>
     <artifactId>arya-banking-common</artifactId>
-    <version>1.2.3</version>
+    <version>1.2.5</version>
 </dependency>
 ```
 
